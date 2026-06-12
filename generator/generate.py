@@ -4,14 +4,14 @@ import csv
 import random
 
 NUM_ROWS = 50
-COLUMNS = ["year", "rating", "pages", "genre"]
+COLUMNS = ["product", "price", "stock", "category"]
 
 def generate_row():
     return {
-        "year": random.randint(1950, 2025),
-        "rating": round(random.uniform(1.0, 10.0), 2),
-        "pages": random.randint(80, 900),
-        "genre": random.choice(["fiction", "science", "history"]),
+        "product": random.choice(["Smartphone", "Laptop", "Headphones", "Monitor", "Keyboard", "Mouse"]),
+        "price": round(random.uniform(10.0, 2000.0), 2),
+        "stock": random.randint(0, 300),
+        "category": random.choice(["Electronics", "Accessories", "Peripherals"]),
     }
 
 OUTPUT_DIR = sys.argv[1] if len(sys.argv) > 1 else "/data"
