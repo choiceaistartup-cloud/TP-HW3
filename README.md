@@ -17,7 +17,6 @@
 │   └── package.json
 ├── data/
 ├── .gitignore
-├── generate.py
 ├── run.sh
 └── README.md
 ```
